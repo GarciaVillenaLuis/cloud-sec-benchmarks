@@ -1,5 +1,5 @@
 {
-  "last_audit_utc": "2026-12-01T07:30:26.690Z",
+  "last_audit_utc": "2026-12-01T07:30:42.491Z",
   "engine_version": "2.4.1",
   "standards": [
     {
@@ -13,10 +13,10 @@
       "framework": "CIS Microsoft Azure Foundations Benchmark",
       "version": "v2.1.0",
       "controls_evaluated": 78,
-      "compliance_rate": "97.2%",
+      "compliance_rate": "97.1%",
       "status": "COMPLIANT"
     }
   ],
   "cspm_posture_score": 98,
-  "integrity_hash": "SHA256:SSL80RPeYh/7fR0VulGxgmFOTN0Uz/jPNe+IQzGlkYU="
+  "integrity_hash": "SHA256:NJpC6Fb29Wuq9sRCEiQ+nRJ5plu8P0y2+mP69B2n6bo="
 }
