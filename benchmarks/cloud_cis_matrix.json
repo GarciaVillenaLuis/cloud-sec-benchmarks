@@ -1,5 +1,5 @@
 {
-  "last_audit_utc": "2026-12-08T07:30:23.828Z",
+  "last_audit_utc": "2026-12-08T07:30:42.926Z",
   "engine_version": "2.4.1",
   "standards": [
     {
@@ -18,5 +18,5 @@
     }
   ],
   "cspm_posture_score": 98,
-  "integrity_hash": "SHA256:tQrVmkKwM/iEfHRFciW4m7uTIuxU6dbOdt+uijjS0OM="
+  "integrity_hash": "SHA256:+p94WD7uvyIz7DWBdPBXVrW0wNmumOlJticLlhhyPEQ="
 }
