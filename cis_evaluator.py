@@ -200,7 +200,7 @@ class CISEvaluator:
             data = json.load(f)
 
         standards = data.get("standards", [])
-        overall_score = data.get("cspm_posture_score", 95)
+        overall_score = data.get("cspm_posture_score")  # None unless supplied by input; never invented
         return {
             "standards_evaluated": standards,
             "overall_cspm_score": overall_score,
