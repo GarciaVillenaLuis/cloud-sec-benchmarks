@@ -1,12 +1,12 @@
 {
-  "last_audit_utc": "2026-12-25T07:30:27.090Z",
+  "last_audit_utc": "2026-12-27T07:30:16.488Z",
   "engine_version": "2.4.1",
   "standards": [
     {
       "framework": "CIS Amazon Web Services Foundations Benchmark",
       "version": "v3.0.0",
       "controls_evaluated": 64,
-      "compliance_rate": "98.7%",
+      "compliance_rate": "98.3%",
       "status": "COMPLIANT"
     },
     {
@@ -18,5 +18,5 @@
     }
   ],
   "cspm_posture_score": 98,
-  "integrity_hash": "SHA256:hhodKjC2FnAT4lZRWUmjbCuDe1hd5xsPeg76G1379Hs="
+  "integrity_hash": "SHA256:AIOhHUzf5lBZ/wW+EUf5D5F9ON+t5WM/fJk9GY9oOtI="
 }
