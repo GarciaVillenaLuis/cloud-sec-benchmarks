@@ -1,22 +1,22 @@
 {
-  "last_audit_utc": "2026-12-28T07:30:44.210Z",
+  "last_audit_utc": "2026-12-30T07:30:16.715Z",
   "engine_version": "2.4.1",
   "standards": [
     {
       "framework": "CIS Amazon Web Services Foundations Benchmark",
       "version": "v3.0.0",
       "controls_evaluated": 64,
-      "compliance_rate": "98.8%",
+      "compliance_rate": "98.3%",
       "status": "COMPLIANT"
     },
     {
       "framework": "CIS Microsoft Azure Foundations Benchmark",
       "version": "v2.1.0",
       "controls_evaluated": 78,
-      "compliance_rate": "97.0%",
+      "compliance_rate": "97.7%",
       "status": "COMPLIANT"
     }
   ],
   "cspm_posture_score": 98,
-  "integrity_hash": "SHA256:uBURCds6E0x60SVWIex4Y2OvCUHFRQF+iz93sX5LTZ8="
+  "integrity_hash": "SHA256:51LpTfZZncUzu8VN1OKcYHyZb8yHu9ghVb1Pvzg16iY="
 }
